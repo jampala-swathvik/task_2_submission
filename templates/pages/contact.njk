@@ -1,0 +1,128 @@
+{% extends "layouts/base.njk" %}
+
+{% block content %}
+<section class="page-hero">
+    <div class="container">
+        <div class="section-heading text-center">
+            <span class="section-tag section-tag-light">Get in touch</span>
+            <h1 class="display-5 fw-bold mt-3 mb-3">Tell us what you are building and where you need help.</h1>
+            <p class="lead text-muted mb-0">Whether you need a new website, a cleaner layout, or help rewriting page content, the first conversation is usually about clarity: what the business does, who it is trying to reach, and what the site should achieve.</p>
+        </div>
+    </div>
+</section>
+
+<section class="section-space pt-0">
+    <div class="container">
+        <div class="contact-layout">
+            <div class="row g-0">
+                <div class="col-lg-5">
+                    <div class="contact-sidebar">
+                        <span class="section-tag mb-3">Studio details</span>
+                        <h2 class="fw-bold mb-3">A simple inquiry is enough to get started.</h2>
+                        <p class="text-white-50 mb-4">Most projects begin with a short message and one call. After that, we suggest the best next step based on scope, content needs, and timeline.</p>
+                        <div class="contact-detail">
+                            <i class="bi bi-envelope"></i>
+                            <div>
+                                <p class="label-text text-white-50 mb-1">Email</p>
+                                <p class="mb-0">hello@northstarstudio.co</p>
+                            </div>
+                        </div>
+                        <div class="contact-detail">
+                            <i class="bi bi-telephone"></i>
+                            <div>
+                                <p class="label-text text-white-50 mb-1">Phone</p>
+                                <p class="mb-0">+91 98867 41230</p>
+                            </div>
+                        </div>
+                        <div class="contact-detail">
+                            <i class="bi bi-geo-alt"></i>
+                            <div>
+                                <p class="label-text text-white-50 mb-1">Location</p>
+                                <p class="mb-0">Bengaluru, India</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-7">
+                    <div class="form-panel">
+                        <form id="contact-form" class="needs-validation row g-3" novalidate>
+                            <div class="col-md-6">
+                                <label for="fullName" class="form-label fw-semibold">Full Name</label>
+                                <input type="text" class="form-control form-control-lg" id="fullName" placeholder="Neha Verma" required>
+                                <div class="invalid-feedback">Please enter your full name.</div>
+                            </div>
+                            <div class="col-md-6">
+                                <label for="emailAddress" class="form-label fw-semibold">Email Address</label>
+                                <input type="email" class="form-control form-control-lg" id="emailAddress" placeholder="neha@company.com" required>
+                                <div class="invalid-feedback">Please enter a valid email address.</div>
+                            </div>
+                            <div class="col-md-6">
+                                <label for="companyName" class="form-label fw-semibold">Company Name</label>
+                                <input type="text" class="form-control form-control-lg" id="companyName" placeholder="Maple & Co." required>
+                                <div class="invalid-feedback">Please add your company name.</div>
+                            </div>
+                            <div class="col-md-6">
+                                <label for="projectType" class="form-label fw-semibold">Project Type</label>
+                                <select id="projectType" class="form-select form-select-lg" required>
+                                    <option value="" selected disabled>Select one</option>
+                                    <option>New website</option>
+                                    <option>Website redesign</option>
+                                    <option>Content refresh</option>
+                                    <option>Design system cleanup</option>
+                                </select>
+                                <div class="invalid-feedback">Please choose a project type.</div>
+                            </div>
+                            <div class="col-12">
+                                <label for="projectMessage" class="form-label fw-semibold">Project Details</label>
+                                <textarea id="projectMessage" class="form-control form-control-lg" rows="5" placeholder="Share a little about the business, what is not working right now, and what kind of timeline you have in mind." required></textarea>
+                                <div class="invalid-feedback">Please share a few project details.</div>
+                            </div>
+                            <div class="col-12">
+                                <div class="form-check">
+                                    <input class="form-check-input" type="checkbox" value="" id="consentCheck" required>
+                                    <label class="form-check-label text-muted" for="consentCheck">
+                                        I understand this form is for project inquiries and a response will be sent by email.
+                                    </label>
+                                    <div class="invalid-feedback">Please confirm before submitting.</div>
+                                </div>
+                            </div>
+                            <div class="col-12 d-flex flex-column flex-sm-row gap-3 align-items-sm-center">
+                                <button class="btn btn-brand btn-lg rounded-pill px-4" type="submit">Submit Inquiry</button>
+                                <span class="small text-muted">Frontend validation only. No backend is connected.</span>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="section-space pt-0">
+    <div class="container">
+        <div class="row g-4">
+            <div class="col-md-4">
+                <article class="service-card h-100">
+                    <span class="icon-chip"><i class="bi bi-clock-history"></i></span>
+                    <h2 class="h5 mt-4">Response Time</h2>
+                    <p class="text-muted mb-0">Most inquiry emails are answered within one business day, usually with a few follow-up questions and available call slots.</p>
+                </article>
+            </div>
+            <div class="col-md-4">
+                <article class="service-card h-100">
+                    <span class="icon-chip"><i class="bi bi-calendar3"></i></span>
+                    <h2 class="h5 mt-4">Availability</h2>
+                    <p class="text-muted mb-0">New projects are scheduled in focused blocks so review cycles stay manageable and deadlines stay realistic.</p>
+                </article>
+            </div>
+            <div class="col-md-4">
+                <article class="service-card h-100">
+                    <span class="icon-chip"><i class="bi bi-laptop"></i></span>
+                    <h2 class="h5 mt-4">Remote Friendly</h2>
+                    <p class="text-muted mb-0">The studio works remotely with clients in different cities and keeps communication straightforward through email and scheduled calls.</p>
+                </article>
+            </div>
+        </div>
+    </div>
+</section>
+{% endblock %}
